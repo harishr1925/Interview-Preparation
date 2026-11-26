@@ -1,0 +1,112 @@
+Core Annotations
+@SpringBootApplication
+This marks the main class of a Spring Boot application, combining the functionality of other key annotations like @Configuration, @EnableAutoConfiguration, and @ComponentScan.
+
+@Configuration
+Use to indicate that a class contains bean definitions and configuration logic.It turns the class into a source of bean definitions, and methods annotated with @Bean define beans.
+
+@ComponentScan
+This specifies the packages to be scanned for Spring components such as controllers, services, and repositories.
+
+@EnableAutoConfiguration
+Enable automatic configuration of the Spring Boot application based on the classpath and properties in the application.properties or application.yml file.
+
+Controller Annotations
+@RestController
+This marks a class as a controller that handles incoming HTTP requests and returns responses in various formats, such as JSON, XML, etc.
+
+@Controller
+Similar to @RestController, this marks a class as a controller but returns responses in the form of views.
+
+Service and Repository Annotations
+@Service
+Use @Service to mark a class as a service providing business logic to the application.
+
+@Repository
+This marks a class as a repository providing data access to the application.Spring converts DB exceptions into Spring exceptions:
+
+Dependency Injection Annotations
+@Autowired
+it automatically injects the required bean into another class  whether it’s constructors, fields, or setter methods.
+  
+Request Mapping Annotations
+@RequestMapping
+used to map HTTP requests (URLs) to specific controller classes 
+This  maps specific methods in a controller to provided endpoints, supporting various HTTP methods (GET, POST, PUT, DELETE, etc.). It’s the foundation for specialized annotations like @GetMapping and @PostMapping.
+
+Data Handling Annotations
+@RequestBody
+@RequestBody extracts the request body from an HTTP request and binds it to a method parameter in a controller, allowing you to receive data in JSON or XML format and convert it into a Java object.
+
+@ResponseBody
+@ResponseBody indicates that the return value of a method should be directly written to the HTTP response body, converting it into the appropriate format, such as JSON or XML.
+
+Path Variable and Request Parameter Annotations
+@PathVariable
+@PathVariable extracts values from the URI path of a URL and binds them to method parameters in a controller, capturing dynamic parts of the URL for use as inputs.
+Eg Path parameters are url path segments that start with a colon ':' e.g. ':id'
+
+
+@RequestParam
+@RequestParam extracts query parameters from the URL of a request and binds them to method parameters in a controller, capturing key-value pairs from the URL’s query string for processing.
+Eg.Used as keyvalue pair ?id=122
+
+Exception Handling Annotations
+@ExceptionHandler
+@ExceptionHandler handles exceptions in a controlled and centralized manner, allowing you to define methods that handle specific exceptions and return custom responses when those exceptions occur.
+
+@RestControllerAdvice
+@RestControllerAdvice creates a global exception handler that can manage exceptions across multiple controllers, centralizing exception-handling logic 
+
+Using @RequestParam
+The 
+@RequestParam annotation is used to extract data from the query parameters in the request URL.
+ Query parameters are the key-value pairs that appear after the ? in a URL. Let’s consider an example where you have a REST API endpoint for searching users based on a query parameter:
+ 
+ 
+ name some of the starter provided by the spring boot?
+ 
+1.spring-boot-starter-web -For building web applications, including RESTful services, using Spring MVC. It uses Tomcat as the default embedded container.
+2. spring-boot-starter-data-jpa- For integrating with databases using Hibernate JPA.
+3.spring-boot-starter-test For testing Spring Boot applications with libraries like JUnit, Hamcrest, and Mockito.
+4.spring-boot-starter-web-services - For using Spring Web Services.
+5.spring-boot-starter-security - For adding security features to your application.
+
+what is autoconfiguration in sb?
+Spring Boot auto-configuration simplifies application setup by automatically configuring Spring and third-party libraries based on dependencies in your project's classpath, eliminating the need for boilerplate configuration. 
+
+Auto-Configuration is a Spring Boot feature that automatically configures your application based on the dependencies present in the classpath,
+ so you don’t need to manually define beans or XML configurations.
+
+
+What is the use of Spring Boot initializr?
+Spring Initializr is a website or web-based tool used to set up Spring Boot projects in an easier and efficient manner. 
+Spring Boot projects can be set up manually, but the configuration might be time-consuming and confusing.
+advt:
+rapid project setup,
+ simplified dependency management, 
+ and customizable configurations,
+ 
+ What it is:
+Spring Boot Actuator is a sub-project of Spring Boot that offers a set of built-in endpoints and tools for managing and monitoring your application. 
+
+28. How to enable Actuator in the Spring boot application?
+Below are the steps to enable actuator in Spring Boot Application:
+
+Add Actuator dependency.
+Enable endpoints in application.properties.
+Run your Spring Boot app.
+
+
+34. What is dependency Injection and its types?
+Dependency Injection (DI) is a design pattern that enables us to produce loosely coupled components. In DI, an object's ability to complete a task depends on another object. There three types of dependency Injections.
+
+Constructor injection: This is the most common type of DI in Spring Boot. In constructor injection, the dependency object is injected into the dependent object's constructor.
+Setter injection: In setter injection, the dependency object is injected into the dependent object's setter method.
+Field injection : In field injection, the dependency object is injected into the dependent object's field.
+
+Dependency
+
+Dependencies are provided through constructor parameters.
+
+Dependencies are set through setter methods after object creation.

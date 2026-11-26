@@ -1,0 +1,127 @@
+🔹 Spring Framework:
+
+Spring Framework is a lightweight, open-source Java framework used to build enterprise-level applications.Its providing dependency injection, 
+inversion of control, and modular components.
+
+Spring Boot
+Both are framework used for developing web apllications
+Spring boot is a Extension of Spring Framework simplifies the code and reduce complexity
+It is a Java based Framework used to develop standAlone,production ready application with minimal configuration
+it simplifies the developments of spring application by offering embedded service ,auto config,fast startup.
+
+
+IOC (Inversion of Control):
+
+->It is a principle
+->It is responsible for craeting, managing and assesmbling the object.
+->IOC Container gets information from the xml file and works accordingly.
+
+Main tasks performed by the iOC container :
+
+1.to instantiate the application class
+2.to configure the object3.to assesmble the dependemcies between the object
+
+Dependency Injection (DI):
+    
+Dependency Injection is a design pattern where Spring provides the required objects (dependencies) to a class instead of the class creating them itself.
+it is a loosely coupling
+
+eh:
+
+Instead of:
+
+Engine engine = new Engine(); // tight coupling
+
+sprring does:
+
+@Autowired
+Engine engine; // loose coupling
+
+Why Dependency Injection?
+
+->Reduces tight coupling
+->Improves testability
+->Makes code easy to maintain
+->Follows IOC principle
+
+Inversion of Control (IoC) is a broad design principle, while Dependency Injection (DI) is a specific design pattern used to implement that principle. 
+
+Types of DI :
+
+In Spring, IOC is implemented using Dependency Injection (DI).
+There are 3 main types
+
+1.Constructor Injection: Dependencies are provided through the constructor
+
+eg:
+@Component
+class Car {
+    Engine engine;
+
+    public Car(Engine engine) {
+        this.engine = engine;
+    }
+}
+
+
+2.Setter Injection: Dependencies are provided using setter methods.
+
+eg:
+@Component
+class Car {
+    Engine engine;
+
+    @Autowired
+    public void setEngine(Engine engine) {
+        this.engine = engine;
+    }
+}
+
+
+3.Field Injection: Dependencies are injected directly into fields.
+
+eg:@Component
+class Car {
+    @Autowired
+    Engine engine;
+}
+
+Which one to prefer?
+
+✔ Constructor Injection (recommended by Spring)
+
+Annoations:
+
+@Component in Spring 
+
+->It is used to mark a class as a Spring-managed bean so that Spring can detect and create its object automatically.
+
+Why @Component?
+
+->Enables auto-detection during component scanning
+->Removes the need for XML bean configuration
+->Allows Dependency Injection using @Autowired
+
+@Component is a tool for registering an object, whereas Dependency Injection (DI) is the DESIGN pattern used to pass that object where it is needed
+
+
+@Autowired in Spring 
+
+->It is  used to automatically inject a required  (bean) into a another class.
+
+What it does?
+
+->Spring finds the matching bean 
+->Injects it automatically
+->Removes the need for new keyword
+
+Where can @Autowired be used in Spring?
+
+@Autowired can be applied in three main places
+
+1.Field Injection :Injects dependency directly into a variable.
+2.Constructor Injection (Recommended ⭐):Injects dependency through the constructor.
+3.Setter Injection : Injects dependency using setter methods.
+
+
+

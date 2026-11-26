@@ -1,0 +1,189 @@
+﻿============================================================
+SPRING BOOT - INTERVIEW QUESTIONS
+============================================================
+
+
+------------------------------------------------------------
+PART A: From Your Notes
+------------------------------------------------------------
+
+[Spring Framework & Spring Boot]
+1. What is the Spring Framework?
+2. What is Spring Boot?
+3. What is the difference between Spring and Spring Boot?
+
+[IoC & Dependency Injection]
+4. What is IoC (Inversion of Control)?
+5. What are the main tasks of the IoC container?
+6. What is Dependency Injection (DI)?
+7. Why Dependency Injection?
+8. What is the difference between IoC and DI?
+9. What are the types of Dependency Injection?
+10. What is Constructor Injection?
+11. What is Setter Injection?
+12. What is Field Injection?
+13. Which type of DI should you prefer?
+
+[Component & Autowired]
+14. What is @Component in Spring? Why use it?
+15. What is the difference between @Component and Dependency Injection?
+16. What is @Autowired?
+17. Where can @Autowired be used?
+
+[Core Annotations]
+18. What is @SpringBootApplication?
+19. What is @Configuration?
+20. What is @ComponentScan?
+21. What is @EnableAutoConfiguration?
+
+[Controller, Service, Repository]
+22. What is @RestController?
+23. What is @Controller? How is it different from @RestController?
+24. What is @Service?
+25. What is @Repository?
+
+[Request Handling Annotations]
+26. What is @RequestMapping?
+27. What is @RequestBody?
+28. What is @ResponseBody?
+29. What is @PathVariable?
+30. What is @RequestParam?
+31. What is the difference between @PathVariable and @RequestParam?
+32. What is @ExceptionHandler?
+33. What is @RestControllerAdvice?
+
+[Starters, Auto-configuration, Initializr, Actuator]
+34. Name some of the starters provided by Spring Boot.
+35. What is auto-configuration in Spring Boot?
+36. What is the use of Spring Initializr?
+37. What is Spring Boot Actuator?
+38. How do you enable Actuator in a Spring Boot application?
+39. Show an example of @RequestParam (search users by name).
+
+------------------------------------------------------------
+PART B: Extra Questions Expected in Interviews
+------------------------------------------------------------
+
+[Container, Beans & Configuration]
+40. What is the difference between BeanFactory and ApplicationContext?
+41. What are the bean scopes in Spring?
+42. What is the bean lifecycle?
+43. What is the difference between @Bean and @Component?
+44. What is the difference between @Component, @Service, @Repository and @Controller?
+45. What are @Qualifier and @Primary?
+46. Why is constructor injection preferred over field injection?
+47. What is @Lazy?
+48. What is a circular dependency and how do you fix it?
+49. What is @Value?
+50. What is @ConfigurationProperties and how is it different from @Value?
+51. What is @Profile?
+52. application.properties vs application.yml?
+53. What is the order of property precedence in Spring Boot (highest first)?
+
+[Web Layer]
+54. What is ResponseEntity?
+55. What is @ResponseStatus?
+56. How do you validate request data?
+57. What are @RequestHeader and @CookieValue?
+58. What is CORS and how do you enable it?
+59. Why use DTOs instead of exposing entities?
+60. How does Spring MVC handle a request (DispatcherServlet flow)?
+61. What is the difference between a Filter and an Interceptor?
+62. What are the commonly used Jackson annotations?
+63. RestTemplate vs WebClient vs RestClient?
+64. What are the ways to handle exceptions in Spring Boot?
+
+[Boot Basics]
+65. What happens when SpringApplication.run() is called?
+66. What is the embedded server and how do you change it or its port?
+67. Executable JAR vs WAR?
+68. What is Spring Boot DevTools?
+69. How does logging work in Spring Boot?
+70. What are the useful Actuator endpoints?
+71. How do you create a custom health indicator?
+72. What are the testing annotations in Spring Boot?
+73. How do you mock a bean in a Spring Boot test?
+74. What are @Scheduled and @Async?
+75. What is @Cacheable?
+76. What changed in Spring Boot 3 (baseline requirements)?
+77. What is the typical layered architecture of a Spring Boot REST app?
+
+------------------------------------------------------------
+PART C: Advanced Questions Expected in Interviews
+------------------------------------------------------------
+
+[Auto-configuration & Container Internals]
+78. How does auto-configuration work internally?
+79. What are the @Conditional... annotations?
+80. How do you exclude an auto-configuration, and how do you see what was auto-configured?
+81. How do you create a custom Spring Boot starter?
+82. Why must your classes be in the same package (or a sub-package) as the main class?
+83. What is the difference between BeanPostProcessor and BeanFactoryPostProcessor?
+84. How does Spring choose a bean when several candidates match?
+85. What are JDK dynamic proxies and CGLIB proxies in Spring?
+86. What are the main AOP concepts?
+87. What is the self-invocation problem?
+88. How does @Transactional work in Spring Boot, and where should it go?
+89. What is the difference between CommandLineRunner and ApplicationRunner?
+90. How do application events work?
+91. How do you enable graceful shutdown?
+92. How do you handle externalized configuration and secrets?
+
+[Web Layer (Advanced)]
+93. How does content negotiation work?
+94. What is ProblemDetail (RFC 7807)?
+95. How do you write a custom interceptor?
+96. How do you handle long-running requests (async REST)?
+97. How do you upload a file?
+98. What are the ways to version a REST API?
+99. How do you implement pagination in a REST API?
+
+[Spring Security]
+100. What is the difference between authentication and authorization?
+101. How do you configure security in Spring Boot 3 (Spring Security 6)?
+102. How does JWT authentication work?
+103. Why is CSRF usually disabled for stateless APIs, and how does CORS fit in?
+104. How do you store passwords?
+105. What is method-level security?
+
+[Production & Operations]
+106. How do you secure Actuator endpoints in production?
+107. How do you expose metrics to Prometheus/Grafana?
+108. What are liveness and readiness probes?
+109. How do you containerize a Spring Boot app?
+110. What is a GraalVM native image / AOT in Spring Boot?
+111. How do you reduce Spring Boot startup time?
+112. How do you tune the embedded Tomcat?
+113. What are virtual threads in Spring Boot?
+114. How do multiple profiles and config imports work?
+115. How do you do integration tests with a real database?
+116. What are the most common startup errors and what do they mean?
+117. How do you safely upgrade from Spring Boot 2 to 3?
+118. How does @ConfigurationProperties binding work (relaxed binding)?
+
+------------------------------------------------------------
+PART D: Scenario Questions
+------------------------------------------------------------
+119. Scenario: the app fails with "Failed to configure a DataSource: 'url' attribute is not specified". What do you do?
+120. Scenario: "Port 8080 was already in use". What are your options?
+121. Scenario: two implementations of an interface exist and the app fails with NoUniqueBeanDefinitionException. How do you fix it?
+122. Scenario: a class is annotated with @Service but the app says the bean is not found. Why?
+123. Scenario: after upgrading Spring Boot the app fails with a circular dependency error. What do you do?
+124. Scenario: you need different DB URLs, log levels and credentials for dev, test and prod. How do you set it up?
+125. Scenario: every API should return errors in one consistent JSON format. How?
+126. Scenario: the API must return all field validation errors with a 400 status. How?
+127. Scenario: a POST request returns 415 Unsupported Media Type. Why?
+128. Scenario: a request returns 400, 404 or 405. How do you tell them apart and debug?
+129. Scenario: the React/Angular frontend gets a CORS error calling your API. What do you check?
+130. Scenario: uploading a 5 MB file fails with an exception. Why?
+131. Scenario: you run 3 instances and the @Scheduled job executes 3 times. How do you fix it?
+132. Scenario: in Kubernetes the pods restart repeatedly. What do you check?
+133. Scenario: one API is slow in production. How do you investigate?
+134. Scenario: the app gets OutOfMemoryError / is OOMKilled in a container. What do you do?
+135. Scenario: you must trace a single request across logs (correlation id). How?
+136. Scenario: under heavy load requests time out although CPU is low. Why?
+137. Scenario: a @Transactional method does not roll back in Spring Boot. Why?
+138. Scenario: your service calls another microservice that is sometimes slow or down. How do you protect yourself?
+139. Scenario: users double-click "Pay" and two payments are created. How do you prevent it?
+140. Scenario: design a clean CRUD REST API for a Student resource in Spring Boot.
+141. Scenario: the JSON response is leaking a sensitive field (for example password). How do you stop it?

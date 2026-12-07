@@ -1,0 +1,338 @@
+﻿============================================================
+CORE JAVA - INTERVIEW QUESTIONS
+============================================================
+
+PRIORITY GUIDE (every question below is tagged)
+🔴 [DEEP]   = Learn in depth: internals + code + 3 follow-ups
+🟠 [MUST]   = Must know perfectly: 1-2 min answer with example
+🟡 [LIKELY] = Very likely: short correct answer
+🟢 [BASIC]  = Good to know: quick definition
+Study order this week: DEEP first, then MUST. Revise LIKELY and BASIC on the train.
+Tip: search (Ctrl+F) for [DEEP] to jump between the red questions.
+
+------------------------------------------------------------
+PART A: From Your Notes
+------------------------------------------------------------
+
+[Java Basics]
+1. 🟢 [BASIC] Describe the features of Java.
+2. 🟢 [BASIC] What is JDK?
+3. 🟢 [BASIC] What is JVM?
+4. 🟢 [BASIC] How does JVM work?
+5. 🟢 [BASIC] What is JRE?
+6. 🟢 [BASIC] What are the types of data types in Java?
+7. 🟢 [BASIC] Explain public static void main(String[] args).
+8. 🟢 [BASIC] Can we use pointers in Java?
+
+[OOPs Concepts]
+9. 🟢 [BASIC] What is OOPS?
+10. 🟢 [BASIC] Why use OOPS?
+11. 🟢 [BASIC] What are the core concepts in OOPS?
+12. 🟢 [BASIC] What is a class?
+13. 🟢 [BASIC] What is an object?
+14. 🟢 [BASIC] What are local variables and instance variables?
+15. 🟡 [LIKELY] What is a constructor? What are its types?
+16. 🟡 [LIKELY] What is the this keyword?
+17. 🟡 [LIKELY] What are this() and super()?
+18. 🟢 [BASIC] What is an anonymous object?
+19. 🟢 [BASIC] What is an anonymous class?
+20. 🟢 [BASIC] What is inheritance?
+21. 🟢 [BASIC] What is redundancy?
+22. 🟢 [BASIC] What is single level inheritance?
+23. 🟢 [BASIC] What is multilevel inheritance?
+24. 🟢 [BASIC] Why is multiple inheritance not supported in Java?
+25. 🟢 [BASIC] Explain inheritance with a real-life scenario.
+26. 🟠 [MUST] What is polymorphism?
+27. 🟠 [MUST] What are the types of polymorphism?
+28. 🟠 [MUST] What is dynamic method dispatch?
+29. 🟠 [MUST] What is method overloading?
+30. 🟠 [MUST] Can we have different return types in method overloading?
+31. 🟠 [MUST] What is method overriding?
+32. 🟠 [MUST] Can you override private or static methods?
+33. 🟠 [MUST] What is upcasting and downcasting?
+34. 🟠 [MUST] What is static binding vs dynamic binding?
+35. 🟠 [MUST] What is encapsulation?
+36. 🟠 [MUST] What is abstraction?
+37. 🟠 [MUST] What is the abstract keyword / abstract class?
+38. 🟠 [MUST] What is an abstract method? What are its rules?
+39. 🟠 [MUST] What is an interface?
+40. 🟠 [MUST] Why do we use interfaces in Java?
+41. 🟠 [MUST] What are the types of interface?
+42. 🟠 [MUST] What is a normal interface?
+43. 🔴 [DEEP] What is a functional interface?
+44. 🔴 [DEEP] What are the common built-in functional interfaces?
+45. 🔴 [DEEP] What is a custom functional interface?
+46. 🟠 [MUST] What is a marker interface?
+47. 🟠 [MUST] What is the difference between an abstract class and an interface?
+48. 🟠 [MUST] What is the difference between a class and an interface?
+49. 🟡 [LIKELY] What is an inner class?
+50. 🟡 [LIKELY] What is an anonymous inner class?
+51. 🟠 [MUST] What is the final keyword?
+52. 🟠 [MUST] What is the difference between final, finally and finalize?
+
+[static Keyword]
+53. 🟠 [MUST] What is the static keyword?
+54. 🟠 [MUST] What is a static variable?
+55. 🟠 [MUST] What is a static method?
+56. 🟠 [MUST] What is a static block?
+57. 🟠 [MUST] What is the difference between a static block and an instance block?
+
+[Memory, String and Wrapper Classes]
+58. 🔴 [DEEP] What is inside JVM memory (stack and heap)?
+59. 🔴 [DEEP] What is the purpose of garbage collection?
+60. 🔴 [DEEP] What is garbage collection and what are its types?
+61. 🟡 [LIKELY] How do you prevent a memory leak?
+62. 🔴 [DEEP] What is a String?
+63. 🔴 [DEEP] What is the String Constant Pool?
+64. 🔴 [DEEP] What is StringBuffer?
+65. 🔴 [DEEP] What is StringBuilder?
+66. 🔴 [DEEP] What is the difference between == and equals()?
+67. 🟡 [LIKELY] Is private the same as immutable?
+68. 🟡 [LIKELY] Give an example of mutable vs immutable in a movie booking system.
+69. 🟠 [MUST] What is the output of System.out.println("Test"+100+200) and System.out.println(100+200+"Test")?
+70. 🟡 [LIKELY] What is a wrapper class?
+71. 🟡 [LIKELY] What is autoboxing and unboxing?
+72. 🟡 [LIKELY] Why do collections need wrapper classes?
+
+[Arrays]
+73. 🟡 [LIKELY] What is an array?
+74. 🟡 [LIKELY] What are the advantages of arrays?
+75. 🟡 [LIKELY] What are the drawbacks of arrays?
+76. 🟡 [LIKELY] What is a multi-dimensional array?
+77. 🟡 [LIKELY] Write a program to sort an array without using a built-in sort.
+
+[Exception Handling]
+78. 🟡 [LIKELY] What is an exception?
+79. 🟡 [LIKELY] What are the types of errors?
+80. 🟡 [LIKELY] What are try and catch?
+81. 🔴 [DEEP] What is the difference between checked and unchecked exceptions?
+82. 🔴 [DEEP] Explain the exception hierarchy.
+83. 🔴 [DEEP] What is the throw keyword?
+84. 🔴 [DEEP] What is the throws keyword?
+85. 🔴 [DEEP] What is the difference between throw, throws and Throwable?
+86. 🔴 [DEEP] Is it mandatory to use try with catch?
+87. 🔴 [DEEP] I have try and finally. How can I make the finally block not execute?
+88. 🔴 [DEEP] When do we throw an exception in a project?
+89. 🔴 [DEEP] How do you handle errors in your project?
+
+[Collections and Generics]
+90. 🟡 [LIKELY] What is the Collection framework?
+91. 🟡 [LIKELY] What is the difference between Collection and Collections?
+92. 🟡 [LIKELY] What is ArrayList?
+93. 🟡 [LIKELY] How is LinkedList resizable?
+94. 🟡 [LIKELY] What is the difference between Set and HashSet?
+95. 🟡 [LIKELY] Give a real-time example of Set.
+96. 🔴 [DEEP] What is HashMap?
+97. 🔴 [DEEP] How are equals() and hashCode() used in HashMap?
+98. 🔴 [DEEP] Why do we override equals() and hashCode()?
+99. 🔴 [DEEP] What is the load factor of HashMap?
+100. 🔴 [DEEP] When does HashMap resizing happen?
+101. 🔴 [DEEP] What is a Red-Black Tree in HashMap?
+102. 🔴 [DEEP] What is the output if we put a null key in HashMap?
+103. 🔴 [DEEP] What is the difference between ConcurrentHashMap and a synchronized HashMap?
+104. 🟠 [MUST] What happens if a collection is modified by multiple threads?
+105. 🟠 [MUST] What is the difference between Comparable and Comparator?
+106. 🟠 [MUST] Can the same class use Comparable and a separate Comparator?
+107. 🟡 [LIKELY] What are generics?
+
+[Java 8, 17 and 21 Features]
+108. 🔴 [DEEP] What are the main features of Java 8?
+109. 🔴 [DEEP] What is a lambda expression?
+110. 🔴 [DEEP] What is a method reference?
+111. 🔴 [DEEP] What is Map.Entry::getKey?
+112. 🔴 [DEEP] What is a default method?
+113. 🔴 [DEEP] What is the Optional class?
+114. 🔴 [DEEP] What are streams?
+115. 🔴 [DEEP] How do streams work?
+116. 🔴 [DEEP] What are terminal operations in streams?
+117. 🔴 [DEEP] Where do you use streams in your project?
+118. 🔴 [DEEP] Give a real-time use of functional interfaces.
+119. 🟠 [MUST] What are the main features of Java 17 (LTS)?
+120. 🟠 [MUST] What are the main features of Java 21 (latest LTS)?
+
+[Multithreading (from your notes)]
+121. 🟡 [LIKELY] What is a thread?
+122. 🟡 [LIKELY] What is multithreading and how does it work?
+123. 🟡 [LIKELY] What is the difference between a thread and a process?
+124. 🟡 [LIKELY] What is IPC?
+125. 🟡 [LIKELY] Explain the thread life cycle.
+126. 🟡 [LIKELY] How does Thread.sleep() work?
+127. 🟡 [LIKELY] What is synchronization?
+128. 🟡 [LIKELY] How do you avoid a collision (race condition)?
+129. 🟡 [LIKELY] How do you synchronize threads?
+130. 🟡 [LIKELY] What is the volatile keyword?
+131. 🟡 [LIKELY] What is a deadlock?
+132. 🟡 [LIKELY] What is a thread pool and how does it work internally?
+133. 🟡 [LIKELY] What is the Java Memory Model (JMM)?
+134. 🟡 [LIKELY] What is the difference between synchronous and asynchronous calls?
+135. 🟡 [LIKELY] How do you use synchronous and asynchronous calls in Java?
+
+[Other Concepts]
+136. 🟡 [LIKELY] Is Java call by value or call by reference?
+137. 🟡 [LIKELY] What is serialization?
+138. 🟠 [MUST] What is a Singleton?
+139. 🟠 [MUST] What does idempotent mean?
+
+[Self Introduction]
+140. 🟠 [MUST] Describe your experience with Core Java and how it relates to the job.
+
+------------------------------------------------------------
+PART B: Extra Questions Expected in Interviews
+------------------------------------------------------------
+
+[Java Basics]
+141. 🟠 [MUST] What is the difference between JDK, JRE and JVM?
+142. 🟡 [LIKELY] What is bytecode, and why is Java platform independent?
+143. 🟡 [LIKELY] What is the JIT compiler?
+144. 🟡 [LIKELY] What are the access modifiers in Java?
+145. 🟡 [LIKELY] What is type casting? Widening vs narrowing.
+146. 🟢 [BASIC] What is var in Java?
+
+[OOPs (Extra)]
+147. 🟡 [LIKELY] What is the difference between inheritance and composition?
+148. 🟡 [LIKELY] What are association, aggregation and composition?
+149. 🟡 [LIKELY] Can a constructor be private, final, static or inherited?
+150. 🟡 [LIKELY] What is constructor chaining?
+151. 🟠 [MUST] What is a covariant return type?
+152. 🟡 [LIKELY] Can we overload the main method?
+153. 🟡 [LIKELY] Can an abstract class have a constructor?
+154. 🟠 [MUST] How does Java handle the diamond problem with default methods?
+155. 🟡 [LIKELY] What is the Object class? Name its important methods.
+
+[Strings (Extra)]
+156. 🔴 [DEEP] Why is String immutable in Java?
+157. 🔴 [DEEP] How many objects are created by String s = new String("Hello");?
+158. 🔴 [DEEP] What does intern() do?
+159. 🟠 [MUST] Compare String, StringBuffer and StringBuilder.
+
+[Exceptions (Extra)]
+160. 🔴 [DEEP] How do you create a custom exception?
+161. 🔴 [DEEP] What is try-with-resources?
+162. 🔴 [DEEP] What is multi-catch?
+163. 🔴 [DEEP] If both try and finally have a return statement, which value is returned?
+164. 🔴 [DEEP] Name the common runtime exceptions and their causes.
+
+[Collections (Extra)]
+165. 🟡 [LIKELY] Explain the Collection hierarchy.
+166. 🟠 [MUST] What is the difference between ArrayList and LinkedList?
+167. 🟠 [MUST] What is the difference between HashSet, LinkedHashSet and TreeSet?
+168. 🟠 [MUST] What is the difference between HashMap, LinkedHashMap and TreeMap?
+169. 🟠 [MUST] What is the difference between HashMap and Hashtable?
+170. 🟠 [MUST] What are fail-fast and fail-safe iterators?
+171. 🟠 [MUST] How do you remove elements while iterating over a list?
+172. 🟠 [MUST] What is the difference between List, Set and Map?
+173. 🟠 [MUST] What is the difference between List.of(), Collections.unmodifiableList() and Arrays.asList()?
+174. 🟠 [MUST] What are Queue, Deque and PriorityQueue?
+
+[Other Concepts (Extra)]
+175. 🟡 [LIKELY] What is the difference between a shallow copy and a deep copy?
+176. 🟡 [LIKELY] What are the transient keyword and serialVersionUID?
+177. 🟢 [BASIC] What is an enum?
+
+------------------------------------------------------------
+PART C: Advanced Questions
+------------------------------------------------------------
+
+[JVM Internals]
+178. 🔴 [DEEP] Explain the JVM memory areas in detail.
+179. 🔴 [DEEP] How does class loading work?
+180. 🔴 [DEEP] How does garbage collection work internally?
+181. 🔴 [DEEP] What is the difference between StackOverflowError and OutOfMemoryError?
+182. 🟢 [BASIC] What are strong, weak, soft and phantom references?
+
+[Collections Internals]
+183. 🔴 [DEEP] Explain how HashMap works internally (put and get).
+184. 🔴 [DEEP] Why is HashMap capacity always a power of 2?
+185. 🔴 [DEEP] What happens if you change a key object's fields after putting it in a HashMap?
+186. 🔴 [DEEP] How does ConcurrentHashMap work internally in Java 8+? Why doesn't it allow null?
+187. 🟠 [MUST] How does ArrayList grow internally?
+188. 🟡 [LIKELY] What is CopyOnWriteArrayList?
+189. 🟡 [LIKELY] How does TreeMap work, and why should compareTo be consistent with equals?
+
+[Objects and Immutability]
+190. 🔴 [DEEP] What are the equals() and hashCode() contracts?
+191. 🔴 [DEEP] How do you create an immutable class?
+192. 🟡 [LIKELY] Why use char[] instead of String for passwords?
+193. 🟡 [LIKELY] Why is String a good HashMap key?
+
+[Advanced Language Features]
+194. 🟡 [LIKELY] What is the difference between a static nested class and an inner class?
+195. 🟡 [LIKELY] Can an interface have private methods?
+196. 🟡 [LIKELY] What are the limitations of records?
+197. 🟡 [LIKELY] What are type erasure and wildcards in generics?
+198. 🟠 [MUST] What are the exception rules for method overriding?
+199. 🟠 [MUST] How can a Singleton be broken, and how do you prevent it?
+200. 🟠 [MUST] What is the Integer cache? Explain Integer a = 127, b = 127; a == b.
+201. 🟢 [BASIC] How do you handle checked exceptions inside a lambda?
+
+------------------------------------------------------------
+PART D: Scenario Questions
+------------------------------------------------------------
+
+[Debugging and Production Scenarios]
+202. 🔴 [DEEP] Scenario: Your service crashes in production with OutOfMemoryError: Java heap space. How do you find the cause?
+203. 🔴 [DEEP] Scenario: You put an object in a HashMap, but get() with an equal-looking key returns null. Why?
+204. 🟡 [LIKELY] Scenario: Your code throws ConcurrentModificationException while removing items from a list in a for-each loop. How do you fix it?
+205. 🟡 [LIKELY] Scenario: A report method builds a big string with += inside a loop of 100,000 records and is very slow. Why, and how do you fix it?
+206. 🟡 [LIKELY] Scenario: You get a NullPointerException in a chain like order.getCustomer().getAddress().getCity(). How do you prevent it?
+207. 🟡 [LIKELY] Scenario: Two threads in your service hang forever and requests stop being processed. How do you investigate?
+208. 🟡 [LIKELY] Scenario: A colleague's code has catch (Exception e) { }. What is wrong with it?
+209. 🔴 [DEEP] Scenario: You add Employee objects to a HashSet but get duplicates. Why?
+210. 🟠 [MUST] Scenario: if (orderCount == expectedCount) works in testing but fails in production for larger numbers. Both are Integer. Why?
+
+[Design and Coding Scenarios]
+211. 🟠 [MUST] Scenario: Sort a list of employees by salary (highest first), then by name.
+212. 🔴 [DEEP] Scenario: Count how many times each character appears in a string.
+213. 🔴 [DEEP] Scenario: Find the duplicate elements in a list.
+214. 🔴 [DEEP] Scenario: Reverse a string without using reverse().
+215. 🔴 [DEEP] Scenario: Design the exception handling for an order service.
+216. 🟡 [LIKELY] Scenario: You need to process a 5 GB file without running out of memory.
+217. 🟡 [LIKELY] Scenario: A failed order is resubmitted, and the same order gets processed twice. How do you prevent it in Java?
+
+------------------------------------------------------------
+PART E: Coding Programs
+------------------------------------------------------------
+
+[String Programs]
+218. 🔴 [DEEP] Write a program to check whether a string is a palindrome.
+219. 🔴 [DEEP] Write a program to check whether two strings are anagrams.
+220. 🔴 [DEEP] Write a program to find the first non-repeating character in a string.
+221. 🔴 [DEEP] Write a program to count the frequency of each word in a sentence.
+222. 🔴 [DEEP] Write a program to reverse the words in a sentence.
+223. 🔴 [DEEP] Write a program to count vowels and consonants in a string.
+
+[Array and Number Programs]
+224. 🔴 [DEEP] Write a program to find the second highest number in an array.
+225. 🔴 [DEEP] Write a program to find the missing number in an array of 1 to n.
+226. 🔴 [DEEP] Write a program to find the maximum and minimum in an array in one pass.
+227. 🔴 [DEEP] Write a program to remove duplicates from a list while keeping the order.
+228. 🔴 [DEEP] Write a program to find the common elements of two lists.
+229. 🔴 [DEEP] Write a program to print the Fibonacci series.
+230. 🔴 [DEEP] Write a program to find the factorial of a number.
+231. 🔴 [DEEP] Write a program to check whether a number is prime.
+232. 🔴 [DEEP] Write a program to swap two numbers without a third variable.
+
+------------------------------------------------------------
+PART F: Output Questions
+------------------------------------------------------------
+
+[Initialization and OOP Output]
+233. 🟠 [MUST] What is the output of this static block, instance block and constructor code?
+234. 🟠 [MUST] What is the output when a child object is created?
+235. 🟠 [MUST] Which method is called with print(null)?
+236. 🟠 [MUST] What does the static method call print?
+237. 🟠 [MUST] What is the output when fields and methods have the same names?
+
+[String and Number Output]
+238. 🟠 [MUST] What do these String comparisons print?
+239. 🟠 [MUST] What does this print, and why is s unchanged?
+240. 🟠 [MUST] What do these char operations print?
+241. 🟠 [MUST] What do these divisions print?
+242. 🟠 [MUST] What are the values of i and j?
+243. 🟠 [MUST] What does 0.1 + 0.2 print?
+
+[Exceptions and Collections Output]
+244. 🟠 [MUST] What does this method return?
+245. 🟠 [MUST] Does this code compile?
+246. 🟠 [MUST] What is the size of the set?
+247. 🟠 [MUST] What happens when you add to Arrays.asList()?
